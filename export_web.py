@@ -113,6 +113,8 @@ def merge_articles(prev, stories, factual, now):
 
 def build_insights(articles, now):
     floor = datetime.fromtimestamp(now - RECENT_DAYS * 86400, tz=timezone.utc).isoformat()
+    for a in articles:   # drop badges carried over from the previous run's store
+        a.pop("coverage", None)
     arts = [a for a in articles if a["iso"] >= floor][:1500]
     clusters = cluster.cluster_articles(arts)
     coverage = cluster.coverage_map(arts, clusters)
