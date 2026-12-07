@@ -1,0 +1,322 @@
+{
+  "ABC News": {
+    "source": "https://mediabiasfactcheck.com/abc-news/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.3,
+    "factual": "HIGH",
+    "factual_score": 1.1,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Al Jazeera": {
+    "source": "https://mediabiasfactcheck.com/al-jazeera/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.2,
+    "factual": "MIXED",
+    "factual_score": 4.7,
+    "credibility": "MEDIUM CREDIBILITY"
+  },
+  "AlterNet": {
+    "source": "https://mediabiasfactcheck.com/alternet/",
+    "lean": "LEFT",
+    "lean_score": -6.9,
+    "factual": "HIGH",
+    "factual_score": 1.8,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Ars Technica": {
+    "source": "https://mediabiasfactcheck.com/ars-technica/",
+    "lean": "LEAST BIASED",
+    "lean_score": -0.6,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "BBC": {
+    "source": "https://mediabiasfactcheck.com/bbc/",
+    "lean": "LEAST BIASED",
+    "lean_score": 1.5,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.1,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Bellingcat": {
+    "source": "https://mediabiasfactcheck.com/bellingcat/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.3,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.5,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Breitbart": {
+    "source": "https://mediabiasfactcheck.com/breitbart/",
+    "lean": "RIGHT",
+    "lean_score": 8.1,
+    "factual": "MIXED",
+    "factual_score": 6.4,
+    "credibility": "LOW CREDIBILITY"
+  },
+  "CBS News": {
+    "source": "https://mediabiasfactcheck.com/cbs-news/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 2.2,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 3.8,
+    "credibility": "MEDIUM CREDIBILITY"
+  },
+  "CNBC": {
+    "source": "https://mediabiasfactcheck.com/cnbc/",
+    "lean": "LEAST BIASED",
+    "lean_score": -0.8,
+    "factual": "HIGH",
+    "factual_score": 1.1,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Christian Science Monitor": {
+    "source": "https://mediabiasfactcheck.com/christian-science-monitor/",
+    "lean": "LEAST BIASED",
+    "lean_score": -0.7,
+    "factual": "HIGH",
+    "factual_score": 0.7,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Common Dreams": {
+    "source": "https://mediabiasfactcheck.com/common-dreams/",
+    "lean": "LEFT",
+    "lean_score": -6.8,
+    "factual": "HIGH",
+    "factual_score": 1.9,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Democracy Now": {
+    "source": "https://mediabiasfactcheck.com/democracy-now/",
+    "lean": "LEFT",
+    "lean_score": -6.4,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "ESPN": {
+    "source": "https://mediabiasfactcheck.com/espn/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.3,
+    "factual": "HIGH",
+    "factual_score": 1.2,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Fox News": {
+    "source": "https://mediabiasfactcheck.com/fox-news/",
+    "lean": "RIGHT",
+    "lean_score": 7.8,
+    "factual": "LOW",
+    "factual_score": 7.1,
+    "credibility": "LOW CREDIBILITY"
+  },
+  "MarketWatch": {
+    "source": "https://mediabiasfactcheck.com/marketwatch/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 2.8,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Mother Jones": {
+    "source": "https://mediabiasfactcheck.com/mother-jones/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -4.4,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "NPR": {
+    "source": "https://mediabiasfactcheck.com/npr/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -2.8,
+    "factual": "HIGH",
+    "factual_score": 0.9,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "National Review": {
+    "source": "https://mediabiasfactcheck.com/national-review/",
+    "lean": "RIGHT",
+    "lean_score": 6.6,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 3.5,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "New York Post": {
+    "source": "https://mediabiasfactcheck.com/new-york-post/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 4.9,
+    "factual": "MIXED",
+    "factual_score": 5.9,
+    "credibility": "MEDIUM CREDIBILITY"
+  },
+  "New York Times": {
+    "source": "https://mediabiasfactcheck.com/new-york-times/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -4.1,
+    "factual": "HIGH",
+    "factual_score": 1.4,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Newsweek": {
+    "source": "https://mediabiasfactcheck.com/newsweek/",
+    "lean": "RIGHT",
+    "lean_score": null,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.6,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Politico": {
+    "source": "https://mediabiasfactcheck.com/politico/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -2.8,
+    "factual": "HIGH",
+    "factual_score": 1.3,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Reason": {
+    "source": "https://mediabiasfactcheck.com/reason/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 3.8,
+    "factual": "HIGH",
+    "factual_score": 1.7,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Salon": {
+    "source": "https://mediabiasfactcheck.com/salon/",
+    "lean": "LEFT",
+    "lean_score": -6.7,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 3.2,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Slate": {
+    "source": "https://mediabiasfactcheck.com/slate/",
+    "lean": "LEFT",
+    "lean_score": -6.4,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.7,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Atlantic": {
+    "source": "https://mediabiasfactcheck.com/the-atlantic/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.3,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Dispatch": {
+    "source": "https://mediabiasfactcheck.com/the-dispatch/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 3.6,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Federalist": {
+    "source": "https://mediabiasfactcheck.com/the-federalist/",
+    "lean": "RIGHT",
+    "lean_score": 7.8,
+    "factual": "MIXED",
+    "factual_score": 6.4,
+    "credibility": "LOW CREDIBILITY"
+  },
+  "The Guardian": {
+    "source": "https://mediabiasfactcheck.com/the-guardian/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.6,
+    "factual": "HIGH",
+    "factual_score": 1.8,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Hill": {
+    "source": "https://mediabiasfactcheck.com/the-hill/",
+    "lean": "LEAST BIASED",
+    "lean_score": 0.4,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.2,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Intercept": {
+    "source": "https://mediabiasfactcheck.com/the-intercept/",
+    "lean": "LEFT",
+    "lean_score": -6.8,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.4,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Nation": {
+    "source": "https://mediabiasfactcheck.com/the-nation/",
+    "lean": "LEFT",
+    "lean_score": -6.4,
+    "factual": "HIGH",
+    "factual_score": 1.9,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "The Verge": {
+    "source": "https://mediabiasfactcheck.com/the-verge/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -2.8,
+    "factual": "HIGH",
+    "factual_score": 1.1,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Time": {
+    "source": "https://mediabiasfactcheck.com/time/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -4.0,
+    "factual": "HIGH",
+    "factual_score": 1.2,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Truthout": {
+    "source": "https://mediabiasfactcheck.com/truth-out/",
+    "lean": "LEFT",
+    "lean_score": -7.4,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 3.7,
+    "credibility": "MEDIUM CREDIBILITY"
+  },
+  "Vox": {
+    "source": "https://mediabiasfactcheck.com/vox/",
+    "lean": "LEFT",
+    "lean_score": -6.4,
+    "factual": "HIGH",
+    "factual_score": 1.9,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Washington Examiner": {
+    "source": "https://mediabiasfactcheck.com/washington-examiner/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 3.8,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.2,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Washington Post": {
+    "source": "https://mediabiasfactcheck.com/washington-post/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.6,
+    "factual": "MOSTLY FACTUAL",
+    "factual_score": 2.1,
+    "credibility": "HIGH CREDIBILITY"
+  },
+  "Washington Times": {
+    "source": "https://mediabiasfactcheck.com/washington-times/",
+    "lean": "RIGHT-CENTER",
+    "lean_score": 4.2,
+    "factual": "MIXED",
+    "factual_score": 6.4,
+    "credibility": "LOW CREDIBILITY"
+  },
+  "Wired": {
+    "source": "https://mediabiasfactcheck.com/wired-magazine/",
+    "lean": "LEFT-CENTER",
+    "lean_score": -3.0,
+    "factual": "HIGH",
+    "factual_score": 1.0,
+    "credibility": "HIGH CREDIBILITY"
+  }
+}
