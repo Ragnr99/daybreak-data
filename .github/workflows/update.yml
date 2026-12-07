@@ -1,0 +1,83 @@
+name: update-data
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Keep the schedule enabled
+        run: gh workflow enable update.yml || true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Get the previous data (history is merged into each run)
+        run: |
+          mkdir -p out
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth=1 origin data
+            git archive FETCH_HEAD | tar -x -C out
+          fi
+
+      - name: Export
+        id: export
+        continue-on-error: true
+        run: python export_web.py --out out
+
+      - name: Validate JSON
+        id: validate
+        if: steps.export.outcome == 'success'
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json
+          a = json.load(open("out/articles.json"))
+          i = json.load(open("out/insights.json"))
+          m = json.load(open("out/meta.json"))
+          json.load(open("out/markets.json"))
+          assert len(a) >= 150, len(a)
+          assert isinstance(i, dict) and i
+          print("ok", len(a), "articles,", m.get("stories"), "stories")
+          PY
+
+      - name: Publish to the data branch (single replaced commit)
+        run: |
+          date -u +%Y-%m-%dT%H:%M:%SZ > out/heartbeat.txt
+          rm -rf pub && mkdir pub && cd pub
+          git init -q -b data
+          if [ "${{ steps.export.outcome }}" = "success" ] && [ "${{ steps.validate.outcome }}" = "success" ]; then
+            cp ../out/*.json .
+          else
+            # keep the last good data, only refresh the heartbeat
+            cp ../out/*.json . 2>/dev/null || true
+          fi
+          cp ../out/heartbeat.txt .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "data $(cat heartbeat.txt)"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+
+      - name: Fail the run if the export or validation failed
+        if: steps.export.outcome != 'success' || steps.validate.outcome != 'success'
+        run: |
+          echo "export or validation failed, only the heartbeat was published"
+          exit 1
